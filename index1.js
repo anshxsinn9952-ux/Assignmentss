@@ -1,6 +1,7 @@
 Section 1 : Variable Operators 
 
 1: Calculator -->
+    
 console.log("1= Add")
 console.log("2= Subtract")
 console.log("3= Multiply")
@@ -24,18 +25,22 @@ if (calculator == 1){
 }
 
 
-2:
+2:  Swapping of 2 no.
 
+let a = 10;
+let b = 20;
 
+let c;
 
+console.log("Before swapping:");
+console.log("a = ", a, "b = ", b);
 
+c = a;
+a = b;
+b = c;
 
-
-
-
-
-
-
+console.log("After swapping:");
+console.log("a = ", a, "b = ", b);
 
 
 3: Student Marks -->
